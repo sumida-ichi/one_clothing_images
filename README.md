@@ -1,0 +1,1 @@
+# one_clothing_images
